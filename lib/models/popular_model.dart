@@ -28,8 +28,8 @@ class PopularModel {
         calories: "350 kcal",
         color: Colors.orangeAccent.shade100,
         isViewed: false,
-        times: "30 mins",
-        difficulty: "Medium",
+        times: "3 Hours",
+        difficulty: "Hard",
       ),
     );
     popularMenus.add(
@@ -39,7 +39,7 @@ class PopularModel {
         calories: "250 kcal",
         color: Colors.pinkAccent.shade100,
         isViewed: false,
-        times: "30 mins",
+        times: "2 Hours",
         difficulty: "Medium",
       ),
     );popularMenus.add(
@@ -49,7 +49,7 @@ class PopularModel {
         calories: "350 kcal",
         color: Colors.orangeAccent.shade100,
         isViewed: false,
-        times: "30 mins",
+        times: "5 Hour",
         difficulty: "Medium",
       ),
     );
@@ -61,7 +61,7 @@ class PopularModel {
         color: Colors.brown.shade100,
         isViewed: false,
         times: "30 mins",
-        difficulty: "Medium",
+        difficulty: "easy",
       ),
     );
     popularMenus.add(
@@ -71,7 +71,7 @@ class PopularModel {
         calories: "250 kcal",
         color: Colors.brown.shade200,
         isViewed: false,
-        times: "30 mins",
+        times: "4 Hours",
         difficulty: "Medium",
       ),
     );
